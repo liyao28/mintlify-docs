@@ -1,0 +1,68 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "willow",
+  "name": "LeoV",
+  "colors": {
+    "primary": "#1E3A5F",
+    "light": "#4A7DBF",
+    "dark": "#0F2340"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "group": "Professional Profile",
+        "pages": [
+          "index",
+          "experience",
+          "skills",
+          "education",
+          "awards"
+        ],
+        "expanded": true
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "contact me",
+          "href": ""
+        }
+      ]
+    }
+  },
+  "navbar": {
+    "links": [
+      {
+        "href": "https://www.linkedin.com/in/leofrancisv",
+        "label": "LinkedIn"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Contact Me",
+      "href": "mailto:outsourcemnl@gmail.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/leofrancisv"
+    }
+  },
+  "description": "Leo Francis Valdez — Operations & Business Systems Specialist. A professional profile covering business systems, process design, AI-augmented operations, revenue operations, customer experience, analytics, and technology-enabled workflows.",
+  "fonts": {
+    "family": "Poppins"
+  },
+  "api": {
+    "url": "full"
+  }
+}
