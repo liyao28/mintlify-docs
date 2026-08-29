@@ -11,15 +11,6 @@
   "navigation": {
     "pages": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "groups": [
-      {
         "group": "Professional Profile",
         "pages": [
           "index",
@@ -29,7 +20,8 @@
           "awards"
         ],
         "expanded": true
-      }
+      },
+      "about"
     ],
     "global": {
       "anchors": [
